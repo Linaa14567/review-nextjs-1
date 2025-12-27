@@ -6,6 +6,7 @@ import { PostType } from "@/lib/posts";
 import Link from "next/link";
 
 
+
 export default function CardClientList({ fetchPosts }: { fetchPosts: Promise<PostType[]> }) {
 
     const posts = use(fetchPosts);

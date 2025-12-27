@@ -1,11 +1,14 @@
 import { Button } from "@/components/ui/button";
-import PostCard from "../components/PostCard";
+
 import { InputOTP, InputOTPGroup, InputOTPSeparator, InputOTPSlot } from "@/components/ui/input-otp";
-import { ArrowUpToLine } from "lucide-react";
+
 import CardCustom from "@/components/CardCustom";
-import CardClientList from "@/components/CardClientList";
+
+
+import { ArrowUpToLine } from "lucide-react";
 import { fetchPosts } from "@/lib/data/fetchPost";
-import Loading from "@/components/Loading";
+import CardClientList from "@/components/CardClientList";
+
 
 
 export default function Home() {
@@ -26,15 +29,14 @@ export default function Home() {
           <InputOTPSlot index={5} />
         </InputOTPGroup>
       </InputOTP>
-
-      <CardCustom
+           <CardCustom
         userId={1}
         id={1}
         body="សួស្តី អ្នកគឺជាអ្នកអានដ៏អស្ចារ្យ!"
         title="ស្វាគមន៍មកកាន់ Next.js"
       />
-
-      <CardClientList fetchPosts={fetchPosts()} />
+     
+      <CardClientList fetchPosts={fetchPosts()}/>
     </div>
   );
 }
